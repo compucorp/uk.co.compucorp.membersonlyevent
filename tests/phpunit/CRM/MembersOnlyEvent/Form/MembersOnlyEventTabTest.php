@@ -14,7 +14,7 @@ class CRM_MembersOnlyEvent_Form_MembersOnlyEventTabTest extends BaseHeadlessTest
    */
   private $membersOnlyEventTab;
 
-  public function setUp() {
+  public function setUp(): void {
     $formController = new CRM_Core_Controller();
     $this->membersOnlyEventTab = new CRM_MembersOnlyEvent_Form_MembersOnlyEventTab();
     $this->membersOnlyEventTab->controller = $formController;
