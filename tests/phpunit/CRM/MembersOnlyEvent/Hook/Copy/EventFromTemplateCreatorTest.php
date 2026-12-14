@@ -21,7 +21,7 @@ class CRM_MembersOnlyEvent_Hook_Copy_EventFromTemplateCreatorTest extends BaseHe
 
   private $event;
 
-  public function setUp() {
+  public function setUp(): void {
     $this->eventTemplate = EventFabricator::fabricate(['is_template' => TRUE]);
     $this->membersOnlyEventTemplate = MembersOnlyEventFabricator::fabricate(['event_id' => $this->eventTemplate->id]);
     $this->event = EventFabricator::fabricate();
